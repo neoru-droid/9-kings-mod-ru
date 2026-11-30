@@ -1,5 +1,7 @@
 # 9 Kings - «Стол Короля» (мод-меню на русском + .CT + сохранение)
 
+**[Живое видео-демо и скриншоты](https://neoru-droid.github.io/games/9-kings/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/e2c3875c-7774-4746-8ce8-1cc6cbf8458a)**
+
 Набор для одиночной игры **9 Kings** (проверено на `v1.0.5`, Steam и GOG):
 
 ![9 Kings - Стол Короля](docs/screenshots/cover_wide.png)
