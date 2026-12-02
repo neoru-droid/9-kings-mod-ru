@@ -1,3 +1,37 @@
+<!-- NEORU_EN_START -->
+[Русский ↓](#ru) · [English Showcase](https://neoru-droid.github.io/en/games/9-kings/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/e2c3875c-7774-4746-8ce8-1cc6cbf8458a)
+
+# 9 Kings - Mod Menu & Cheat Engine Table (.CT)
+
+King's Table mod menu (5x5 board editor, 140 cards, 145 decrees, diplomacy, 10 kings Lv.99), free Lite version, 4-entry .CT table, and starter save.
+
+Interface: RU (EN update planned)
+
+## Features
+
+- King's Table (5x5 board): unlock all 25 plots, +1 level upgrade, +5 units, and clear any tile via the board inspector
+- 140-card deck spawner (11 filters, add straight to hand), 145 royal decrees, Enemy/Ally diplomacy, and all 10 kings (level 99)
+- 12 seals (+100/+1K gold, invincible Castle and Army, 1 HP enemies, 3x damage, 0-cost rerolls, Merchant every year, 1x-6x speed), free Lite, .CT table, and starter save
+
+## Install
+
+1. Download the latest archive from Releases or Boosty and extract the full folder.
+2. On Windows run the setup `.exe`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
+
+VirusTotal: [9Kings-Trainer-RU-v1.0.zip - 9/72](https://www.virustotal.com/gui/file/a2f1aa10a928ac499af0c159569e8b076e474d33bd6e9d01bfacd79c4b00c7d6) · [9Kings-CheatTable-RU-v1.0.zip - 0/64](https://www.virustotal.com/gui/file/e2bec28931b326fdfb2ba08a83facdc0807c698268215fc0081c520099cecac6) · [9Kings_RU_v1.0.CT - 0/61](https://www.virustotal.com/gui/file/ad572e136f7aa1e8603341ba22c1ac523b2f3e3c6d944b14f41d650027cb7a0d) · [9Kings-Save-10Kings-Lv99-RU-v1.0.zip - 0/63](https://www.virustotal.com/gui/file/ce8e440b8cbe90d4b4abeba84e2b7a1892a19ea6ae4afeafb91d49ef25b84c5f) · [9Kings-Lite-RU-v1.0.zip - 0/72](https://www.virustotal.com/gui/file/23deeab25ab66c86425da7e126fff47c514a2593131c7693ac29189cca1b5e1a)
+
+## Links
+
+- [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/9-kings/)
+- [Boosty (downloads & early access)](https://boosty.to/cd_tixo/posts/e2c3875c-7774-4746-8ce8-1cc6cbf8458a)
+- [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
+- [All games catalog](https://neoru-droid.github.io/en/)
+<!-- NEORU_EN_END -->
+
+---
+
+<a id="ru"></a>
+
 # 9 Kings - «Стол Короля» (мод-меню на русском + .CT + сохранение)
 
 **[Живое видео-демо и скриншоты](https://neoru-droid.github.io/games/9-kings/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/e2c3875c-7774-4746-8ce8-1cc6cbf8458a)**
