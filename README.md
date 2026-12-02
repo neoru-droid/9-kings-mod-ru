@@ -1,79 +1,78 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#ru) · [English Showcase](https://neoru-droid.github.io/en/games/9-kings/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/e2c3875c-7774-4746-8ce8-1cc6cbf8458a)
+[Русский ↓](#ru)
 
-# 9 Kings - Mod Menu & Cheat Engine Table (.CT)
+# 9 Kings - King's Table Mod Menu v1.2 & Cheat Engine Table (.CT)
 
-King's Table mod menu (5x5 board editor, 140 cards, 145 decrees, diplomacy, 10 kings Lv.99), free Lite version, 4-entry .CT table, and starter save.
+Native in-game mod menu ([`winhttp.dll`](https://github.com/neoru-droid/9-kings-mod-ru/releases/latest), zero `.exe`, native **EN | RU** header switch, Steam Deck / gamepad `L3 + R3`), Cheat Engine table (`.CT`), and starter save for **9 Kings** single-player (tested on Steam `v1.0.5` build `26957174` and GOG `60257171034018028`). Auto-disables in PvP / multiplayer.
 
 Interface: EN / RU
 
-## Features
+## Features (v1.2)
 
-- King's Table (5x5 board): unlock all 25 plots, +1 level upgrade, +5 units, and clear any tile via the board inspector
-- 140-card deck spawner (11 filters, add straight to hand), 145 royal decrees, Enemy/Ally diplomacy, and all 10 kings (level 99)
-- 12 seals (+100/+1K gold, invincible Castle and Army, 1 HP enemies, 3x damage, 0-cost rerolls, Merchant every year, 1x-6x speed), free Lite, .CT table, and starter save
+- **5x5 Tile & Unit Architect:** unlock individual or all 25 tiles, live **Swap Tile** (`Tile A <-> Tile B`), direct card Place/Replace onto unlocked tiles, `+1/-1` Level, `+5/-5` Troops, mass `+1 Level`, and Clear Tile.
+- **Hand Deck Builder:** live Hand Cards strip with 1-click `[x]` remove, Clear Hand, 140-card catalog with 11 king suit filters, and 3 user-saveable Hand Deck Presets persisted across runs.
+- **Army Damage & HP Multipliers:** smooth `1x / 2x / 3x / 5x / 10x` Damage and HP toggles for your army with clean rollback via `Alt+0`.
+- **145 Royal Decrees, Diplomacy & 10 Kings:** apply any decree in 1 click, toggle Enemy/Ally diplomacy, unlock all 10 kings (Lv. 99) and 81 trials without touching achievements.
+- **12 Quick Seals & Safety:** `+100/+1K` gold, invincible Castle & Army, 1 HP foes, 0-cost rerolls, Merchant every year, `1x-6x` speed, Comfort/Empire presets, `80% / 100% / 125%` UI scale (Steam Deck ready), offline save backup, and `Alt+0` full reset.
+- **Cheat Engine `.CT` v1.2 & Starter Save:** 4 reversible scripts and `9KingsSettings.json` (all 10 kings Lv. 99, 0 achievements unlocked).
 
 ## Install
 
-1. Download the latest archive from Releases or Boosty and extract the full folder.
-2. On Windows run the setup `.exe`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
+1. **Windows (Steam & GOG):** extract `payload\files\winhttp.dll` from `9Kings-ModMenu-Nexus-v1.2.zip` next to `9Kings.exe`. Press `F1` (`F2 / Insert / Home` or gamepad `L3 + R3`) in-game. Delete `winhttp.dll` to uninstall.
+2. **Steam Deck / Linux (Proton):** run `sh install-steamdeck.sh --lang en` and add `WINEDLLOVERRIDES="winhttp=n,b" %command%` to Steam Launch Options.
+3. **Cheat Engine `.CT` / Starter Save:** open `9Kings_RU_v1.2.CT` in Cheat Engine 7.5+ (`9Kings.exe`); copy `9KingsSettings.json` into `%USERPROFILE%\AppData\LocalLow\SadSocket\9Kings\`.
 
-VirusTotal: [9Kings-Trainer-RU-v1.1.zip - 7/65](https://www.virustotal.com/gui/file/1026d996723e0ba2576272a5f34fd90d6a052ffc45b369efe4c5356dc9feae8e) · [9Kings-Lite-RU-v1.1.zip - 0/66](https://www.virustotal.com/gui/file/482fbbae17cd3b804e5aa10b02ba62cb1032871a0235f26e75caa1bdde379260) · [9Kings-CheatTable-RU-v1.1.zip - 0/64](https://www.virustotal.com/gui/file/6cc6de601dd47cdcad5345385b671021cde0c747c0d1b77737f3e1ba4758d97b) · [9Kings-Save-10Kings-Lv99-RU-v1.1.zip - 0/62](https://www.virustotal.com/gui/file/e8df269ec06525f065fa9147e8b90260e853942cd242f37692d88d765ead269d)
+## VirusTotal
 
-## Links
+- [9Kings-ModMenu-Nexus-v1.2.zip (1/66)](https://www.virustotal.com/gui/file/278576eb4858beebdddfdc19dd6b45fd34092f99bc7914bb3d51593e9e193d92)
+- [9Kings-CheatTable-RU-v1.2.zip (0/64)](https://www.virustotal.com/gui/file/98828dce9299d08ae071438139ec15e4d80782131493c5f0e24def06137f456a)
+- [9Kings_RU_v1.2.CT (0/60)](https://www.virustotal.com/gui/file/e0eca7cfa373cee8d73266249e2f3ef8210253f98fce9a334c7edcf1294b0063)
+- [9Kings-Save-10Kings-Lv99-RU-v1.2.zip (0/63)](https://www.virustotal.com/gui/file/d1b6f228a2b0a62166d0b17cde63e06a57e7ca0f884609f16f8207a3d5d48f20)
 
-- [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/9-kings/)
-- [Boosty (downloads & early access)](https://boosty.to/cd_tixo/posts/e2c3875c-7774-4746-8ce8-1cc6cbf8458a)
-- [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
-- [All games catalog](https://neoru-droid.github.io/en/)
+Author: **neoru-droid**
 <!-- NEORU_EN_END -->
 
 ---
 
 <a id="ru"></a>
 
-# 9 Kings - «Стол Короля» (мод-меню на русском + .CT + сохранение)
+# 9 Kings - «Стол Короля» v1.2 (мод-меню, таблица .CT и сохранение)
 
-**[Живое видео-демо и скриншоты](https://neoru-droid.github.io/games/9-kings/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/e2c3875c-7774-4746-8ce8-1cc6cbf8458a)**
-
-Набор для одиночной игры **9 Kings** `v1.1` (проверено на `v1.0.5`, Steam и GOG, встроенный переключатель языка `RU | EN` в шапке окна и установщике):
+Нативное внутриигровое мод-меню (`winhttp.dll`, `0 .exe`, встроенный переключатель языка `RU | EN` в шапке окна, поддержка Windows, Steam Deck и геймпада `L3 + R3`), таблица Cheat Engine (`.CT`) и стартовое сохранение для одиночной игры **9 Kings** (проверено на Steam `v1.0.5` build `26957174` и GOG `60257171034018028`). В PvP / сетевой игре отключается автоматически.
 
 ![9 Kings - Стол Короля](docs/screenshots/cover_wide.png)
 
 ## Скачать
 
-- **Мод-меню Lite (`9Kings-Lite-RU-v1.1.zip`, Windows Steam/GOG + Steam Deck / Linux Proton, `F1` / `L3+R3`)** - [Скачать архив в 1 клик](https://github.com/neoru-droid/9-kings-mod-ru/releases/download/v1.1.0/9Kings-Lite-RU-v1.1.zip) · [Все версии и файлы](https://github.com/neoru-droid/9-kings-mod-ru/releases/tag/v1.1.0)
-- **Таблица Cheat Engine (`9Kings_RU_v1.1.CT`, `9Kings-CheatTable-RU-v1.1.zip`) и стартовое сохранение (`9Kings-Save-10Kings-Lv99-RU-v1.1.zip`)** - открыты сразу в [GitHub Releases v1.1.0](https://github.com/neoru-droid/9-kings-mod-ru/releases/tag/v1.1.0).
-- **Полное внутриигровое мод-меню «Стол Короля» (`9Kings-Trainer-RU-v1.1.zip`, Windows Steam/GOG + Steam Deck / Linux Proton)** - доступно в 14-дневном раннем доступе на [Boosty](https://boosty.to/cd_tixo/posts/e2c3875c-7774-4746-8ce8-1cc6cbf8458a) (подписка `120 ₽` в первый месяц открывает все новинки сразу, дешевле разовой покупки поста за `150 ₽`) и автоматически откроется в этом релизе **14 декабря 2026**.
+- **Мод-меню «Стол Короля» v1.2 (`9Kings-ModMenu-Nexus-v1.2.zip`, `0 .exe`, `RU | EN`, Windows + Steam Deck)**, **таблица `.CT` v1.2** и **стартовое сохранение (10 королей ур. 99)** доступны в разделе [GitHub Releases](https://github.com/neoru-droid/9-kings-mod-ru/releases/latest).
 
-## Что внутри
+## Возможности v1.2
 
-1. **«Стол Короля Lite» (`9Kings-Lite-RU-v1.1.zip`, открыт сразу)** - 8 печатей прямо поверх игры (`F1` / `L3 + R3`, `Alt+1..6`, `Alt+0`): золото `+100` / `+1 000`, бессмертие замка, бесплатные рероллы, торговец каждый год, скорость боя `x1 / x2 / x4`, пресет «Комфорт», сброс, масштаб `80 / 100 / 125%`, мини-HUD, бэкап сейва и автоблокировка в PvP.
-2. **Полный «Стол Короля» (`9Kings-Trainer-RU-v1.1.zip`)** - авторское мод-меню в карточном стиле самой игры (`F1` / `F2` / `Insert` / `Home` / `L3 + R3`, `Alt+1..8`, `Alt+0`, масштаб `80% / 100% / 125%`, мини-HUD, бэкап `9KingsSettings.json`, автоблокировка в PvP):
-   - **Интерактивная доска 5x5:** все 25 клеток поля с мастью, уровнем и численностью отряда; справа игральная карта-инспектор с апгрейдом `+1 уровень`, `+5 бойцов`, очисткой клетки, открытием всех 25 клеток и массовым апгрейдом поля.
-   - **Колода карт (140 карт на русском):** 11 фильтров по королям (включая Короля Алчности и особые карты) - клик по любой карте добавляет её прямо в руку игрока.
-   - **Указы и короли:** 145 королевских указов на русском с применением в 1 клик, переключение дипломатии (`Враг / Союзник`) и открытие всех 10 королей (включая Джокера) на 99 ур. + 81 испытание без тронутых достижений.
-   - **Лента печатей:** `+100` / `+1 000` золота, бессмертие замка и армии, враги 1 ОЗ, урон x3, бесплатные рероллы, торговец каждый год, скорость `x1 / x2 / x4 / x6`, пресеты `Комфорт`, `Империя`, `Сброс`.
-3. **Таблица Cheat Engine (`9Kings_RU_v1.1.CT`)** - 4 базовых скрипта: золото `+1 000`, бессмертие замка, торговец каждый год и сброс счётчика рероллов.
-4. **Стартовое сохранение (`9Kings-Save-10Kings-Lv99-RU-v1.1.zip`)** - `9KingsSettings.json` с открытыми всеми 10 королями (ур. 99), 81/81 испытанием и `0` разблокированных достижений.
+- **Архитектор поля 5x5:** открытие отдельных или всех 25 клеток, живой обмен клеток местами (**Обмен клеток**), прямая установка и замена карт на открытой клетке, `+1/-1` уровень, `+5/-5` бойцов, массовый апгрейд поля и очистка клетки.
+- **Конструктор руки:** живая полоса текущих карт в руке с удалением `[x]` в 1 клик, очистка руки, каталог из 140 карт с 11 фильтрами королей и 3 сохраняемых пресета руки между забегами.
+- **Множители урона и ОЗ армии:** переключение множителей урона и здоровья армии (`1x / 2x / 3x / 5x / 10x`) с чистым откатом по `Alt+0`.
+- **145 указов, дипломатия и 10 королей:** применение любого указа в 1 клик, дипломатия `Враг / Союзник`, открытие всех 10 королей (ур. 99) и 81 испытания без тронутых достижений.
+- **12 печатей и удобство:** `+100 / +1 000` золота, бессмертие замка и армии, враги 1 ОЗ, бесплатные рероллы, торговец каждый год, скорость `x1..x6`, пресеты `Комфорт / Империя / Сброс`, масштаб `80% / 100% / 125%` (Steam Deck и 4K), бэкап сохранений и откат по `Alt+0`.
+- **Таблица `.CT` v1.2 и сохранение:** 4 обратимых скрипта и `9KingsSettings.json` (10 королей ур. 99, 0 достижений).
 
 ## Скриншоты из игры
 
-![Стол Короля Lite поверх поля 9 Kings: 8 печатей, золото +1000 и пресет Комфорт](docs/screenshots/mod_lite_seals.png)
-![Стол Короля поверх поля 9 Kings: доска 5x5, Замок в центре и 25/25 клеток](docs/screenshots/mod_board_meadow.png)
-![Колода 140 играбельных карт на русском с выдачей в руку](docs/screenshots/mod_deck_140.png)
+![Стол Короля v1.2: Архитектор поля 5x5, Обмен клеток и множители урона/ОЗ армии](docs/screenshots/mod_board_meadow.png)
+![Стол Короля v1.2: Конструктор руки с 3 пресетами и колода 140 карт](docs/screenshots/mod_deck_140.png)
 ![145 королевских указов на русском, дипломатия королей и открытие 10 королей](docs/screenshots/mod_decrees_diplomacy.png)
 ![Таблица Cheat Engine на русском поверх 9 Kings](docs/screenshots/ce_live.png)
 
 ## Установка
 
-- **Windows (Steam и GOG):** закройте игру, распакуйте `9Kings-Trainer-RU-v1.1.zip` целиком в отдельную папку и запустите `9Kings-Trainer-Setup.exe` (либо `install-manual.bat`). Для удаления запустите установщик снова и нажмите «Удалить мод-меню».
-- **Steam Deck / Linux (Proton):** распакуйте архив, выполните `sh install-steamdeck.sh` и добавьте в параметры запуска Steam: `WINEDLLOVERRIDES="winhttp=n,b" %command%`.
-- **Сохранение:** скопируйте `9KingsSettings.json` в `%USERPROFILE%\AppData\LocalLow\SadSocket\9Kings\`.
+- **Windows (Steam и GOG):** распакуйте `payload\files\winhttp.dll` из `9Kings-ModMenu-Nexus-v1.2.zip` рядом с `9Kings.exe`. В игре нажмите `F1` (`L3 + R3` на геймпаде). Для удаления просто уберите `winhttp.dll`.
+- **Steam Deck / Linux (Proton):** выполните `sh install-steamdeck.sh` и добавьте в параметры запуска Steam: `WINEDLLOVERRIDES="winhttp=n,b" %command%`.
+- **Таблица `.CT` и сохранение:** откройте `9Kings_RU_v1.2.CT` в Cheat Engine 7.5+ (`9Kings.exe`); скопируйте `9KingsSettings.json` в `%USERPROFILE%\AppData\LocalLow\SadSocket\9Kings\`.
 
-## Ссылки
+## VirusTotal
 
-- Страница игры с видео-демо и инструкцией: https://neoru-droid.github.io/games/9-kings/
-- Полный выпуск на Boosty (ранний доступ 14 дней и заказ своей игры `350 / 750 ₽`): https://boosty.to/cd_tixo/posts/e2c3875c-7774-4746-8ce8-1cc6cbf8458a
-- Все переводы и моды с поиском: https://neoru-droid.github.io/
-- Telegram (анонсы и фиксы под патчи): https://t.me/neoru_droid
+- [9Kings-ModMenu-Nexus-v1.2.zip (`1/66`)](https://www.virustotal.com/gui/file/278576eb4858beebdddfdc19dd6b45fd34092f99bc7914bb3d51593e9e193d92)
+- [9Kings-CheatTable-RU-v1.2.zip (`0/64`)](https://www.virustotal.com/gui/file/98828dce9299d08ae071438139ec15e4d80782131493c5f0e24def06137f456a)
+- [9Kings_RU_v1.2.CT (`0/60`)](https://www.virustotal.com/gui/file/e0eca7cfa373cee8d73266249e2f3ef8210253f98fce9a334c7edcf1294b0063)
+- [9Kings-Save-10Kings-Lv99-RU-v1.2.zip (`0/63`)](https://www.virustotal.com/gui/file/d1b6f228a2b0a62166d0b17cde63e06a57e7ca0f884609f16f8207a3d5d48f20)
+
+Автор: **neoru-droid**
