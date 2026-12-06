@@ -35,6 +35,8 @@ Author: **neoru-droid**
 
 ---
 
+Storefront page with video demo and downloads: [https://neoru-droid.github.io/en/games/9-kings/](https://neoru-droid.github.io/en/games/9-kings/)
+
 <a id="ru"></a>
 
 # 9 Kings - «Стол Короля» v1.3 (мод-меню, таблица .CT и сохранение)
@@ -78,3 +80,5 @@ Author: **neoru-droid**
 - [9Kings-Save-10Kings-Lv99-RU-v1.3.zip (`0/64`)](https://www.virustotal.com/gui/file/d8d7e7abe3ce34dfe0fb31cb2428a55c00249f9752dd58631f40377ae1247093)
 
 Автор: **neoru-droid**
+
+Страница проекта с видео-демо и загрузками: [https://neoru-droid.github.io/games/9-kings/](https://neoru-droid.github.io/games/9-kings/)
