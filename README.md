@@ -1,9 +1,13 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru)
+[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/9-kings/)
 
 # 9 Kings - King's Table Mod Menu v1.3 & Cheat Engine Table (.CT)
 
-Native in-game mod menu ([`winhttp.dll`](https://github.com/neoru-droid/9-kings-mod-ru/releases/latest), zero `.exe`, native **EN | RU** header switch, Steam Deck / gamepad `L3 + R3`), Cheat Engine table (`.CT`), and starter save for **9 Kings** single-player (tested on Steam `v1.0.5` build `26957174` and GOG `60257171034018028`). Auto-disables in PvP / multiplayer.
+Native in-game mod menu ([`winhttp.dll`](https://github.com/neoru-droid/9-kings-mod-ru/releases/latest), native **EN / RU** header switch, Steam Deck / gamepad `L3 + R3`), Cheat Engine table (`.CT`), and starter save for **9 Kings** single-player (tested on Steam `v1.0.5` build `26957174` and GOG `60257171034018028`). Auto-disables in PvP / multiplayer.
+
+**[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/en/games/9-kings/)**
+
+Mirror: [GitHub Releases](https://github.com/neoru-droid/9-kings-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/e2c3875c-7774-4746-8ce8-1cc6cbf8458a)
 
 Interface: EN / RU
 
@@ -35,19 +39,23 @@ Author: **neoru-droid**
 
 ---
 
-Storefront page with video demo and downloads: [https://neoru-droid.github.io/en/games/9-kings/](https://neoru-droid.github.io/en/games/9-kings/)
-
 <a id="user-content-ru"></a>
 
 # 9 Kings - «Стол Короля» v1.3 (мод-меню, таблица .CT и сохранение)
 
-Нативное внутриигровое мод-меню (`winhttp.dll`, `0 .exe`, встроенный переключатель языка `RU | EN` в шапке окна, поддержка Windows, Steam Deck и геймпада `L3 + R3`), таблица Cheat Engine (`.CT`) и стартовое сохранение для одиночной игры **9 Kings** (проверено на Steam `v1.0.5` build `26957174` и GOG `60257171034018028`). В PvP / сетевой игре отключается автоматически.
+Нативное внутриигровое мод-меню (`winhttp.dll`, встроенный переключатель языка `EN / RU` в шапке окна, поддержка Windows, Steam Deck и геймпада `L3 + R3`), таблица Cheat Engine (`.CT`) и стартовое сохранение для одиночной игры **9 Kings** (проверено на Steam `v1.0.5` build `26957174` и GOG `60257171034018028`). В PvP / сетевой игре отключается автоматически.
+
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/9-kings/)**
+
+Зеркало: [GitHub Releases](https://github.com/neoru-droid/9-kings-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/e2c3875c-7774-4746-8ce8-1cc6cbf8458a) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
 ![9 Kings - Стол Короля](docs/screenshots/cover_wide.png)
 
 ## Скачать
 
-- **Мод-меню «Стол Короля» v1.3 (`9Kings-ModMenu-RU-v1.3.zip`, `0 .exe`, `RU | EN`, Windows + Steam Deck)**, **таблица `.CT` v1.3** и **стартовое сохранение (10 королей ур. 99)** доступны в разделе [GitHub Releases](https://github.com/neoru-droid/9-kings-mod-ru/releases/latest).
+- **[Видео-демо, инструкция и файлы на витрине](https://neoru-droid.github.io/games/9-kings/)**
+- Зеркало архивов: [GitHub Releases](https://github.com/neoru-droid/9-kings-mod-ru/releases/latest)
+- Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/e2c3875c-7774-4746-8ce8-1cc6cbf8458a) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
 ## Возможности v1.3
 
