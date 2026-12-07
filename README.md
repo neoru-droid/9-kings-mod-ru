@@ -1,5 +1,5 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#ru)
+[Русский ↓](#user-content-ru)
 
 # 9 Kings - King's Table Mod Menu v1.3 & Cheat Engine Table (.CT)
 
@@ -37,7 +37,7 @@ Author: **neoru-droid**
 
 Storefront page with video demo and downloads: [https://neoru-droid.github.io/en/games/9-kings/](https://neoru-droid.github.io/en/games/9-kings/)
 
-<a id="ru"></a>
+<a id="user-content-ru"></a>
 
 # 9 Kings - «Стол Короля» v1.3 (мод-меню, таблица .CT и сохранение)
 
