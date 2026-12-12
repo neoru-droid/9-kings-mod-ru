@@ -1,11 +1,11 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/9-kings/)
+[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.com/en/games/9-kings/)
 
 # 9 Kings - King's Table Mod Menu v1.3 & Cheat Engine Table (.CT)
 
 Native in-game mod menu ([`winhttp.dll`](https://github.com/neoru-droid/9-kings-mod-ru/releases/latest), native **EN / RU** header switch, Steam Deck / gamepad `L3 + R3`), Cheat Engine table (`.CT`), and starter save for **9 Kings** single-player (tested on Steam `v1.0.5` build `26957174` and GOG `60257171034018028`). Auto-disables in PvP / multiplayer.
 
-**[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/en/games/9-kings/)**
+**[Video demo, screenshots & download on the Showcase](https://neoru-droid.com/en/games/9-kings/)**
 
 Mirror: [GitHub Releases](https://github.com/neoru-droid/9-kings-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/e2c3875c-7774-4746-8ce8-1cc6cbf8458a)
 
@@ -45,7 +45,7 @@ Author: **neoru-droid**
 
 Нативное внутриигровое мод-меню (`winhttp.dll`, встроенный переключатель языка `EN / RU` в шапке окна, поддержка Windows, Steam Deck и геймпада `L3 + R3`), таблица Cheat Engine (`.CT`) и стартовое сохранение для одиночной игры **9 Kings** (проверено на Steam `v1.0.5` build `26957174` и GOG `60257171034018028`). В PvP / сетевой игре отключается автоматически.
 
-**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/9-kings/)**
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.com/games/9-kings/)**
 
 Зеркало: [GitHub Releases](https://github.com/neoru-droid/9-kings-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/e2c3875c-7774-4746-8ce8-1cc6cbf8458a) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
@@ -53,7 +53,7 @@ Author: **neoru-droid**
 
 ## Скачать
 
-- **[Видео-демо, инструкция и файлы на витрине](https://neoru-droid.github.io/games/9-kings/)**
+- **[Видео-демо, инструкция и файлы на витрине](https://neoru-droid.com/games/9-kings/)**
 - Зеркало архивов: [GitHub Releases](https://github.com/neoru-droid/9-kings-mod-ru/releases/latest)
 - Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/e2c3875c-7774-4746-8ce8-1cc6cbf8458a) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
@@ -89,4 +89,4 @@ Author: **neoru-droid**
 
 Автор: **neoru-droid**
 
-Страница проекта с видео-демо и загрузками: [https://neoru-droid.github.io/games/9-kings/](https://neoru-droid.github.io/games/9-kings/)
+Страница проекта с видео-демо и загрузками: [https://neoru-droid.com/games/9-kings/](https://neoru-droid.com/games/9-kings/)
